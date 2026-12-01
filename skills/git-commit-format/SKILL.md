@@ -1,5 +1,6 @@
 ---
 name: Git Commit Format
+disable-model-invocation: true
 description: "Apply HyperShift conventional commit formatting rules. Use when generating commit messages or creating commits."
 ---
 

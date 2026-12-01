@@ -1,5 +1,6 @@
 ---
 name: make-your-own-arch-distro
+disable-model-invocation: true
 description: Use when building, teaching, or maintaining an Arch Linux derivative, custom distro, rootfs, live ISO, installer, signed package repository, desktop edition, hardware port, first-boot wizard, system update, rollback, or recovery; including 从零制作 Arch 发行版、Hyprland/Quickshell 定制和 Apple/T2/Asahi 适配。
 ---
 

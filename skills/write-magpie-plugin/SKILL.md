@@ -1,5 +1,6 @@
 ---
 name: write-magpie-plugin
+disable-model-invocation: true
 description: "Use when 为 magpie（usemagpie.ai）编写或排查供应商、网关中间件、异步请求钩子、工具、Agent、页面和面板插件，接入登录、额度、签到或模型负载，或发布到 npm 或 magpie-community。English: usemagpie plugin development, provider auth, gateway hooks, tools, agents and pages."
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: media-search
+disable-model-invocation: true
 description: 搜索电影种子/磁力链接、搜索下载音乐专辑、管理 qBittorrent 下载任务。触发词：找资源、下载、磁力、种子、torrent、magnet、影视、音乐下载、qBt、搜电影、下电影、搜歌、下歌
 ---
 

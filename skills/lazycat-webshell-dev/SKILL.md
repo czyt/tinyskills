@@ -1,5 +1,6 @@
 ---
 name: lazycat-webshell-dev
+disable-model-invocation: true
 description: Use when developing or reviewing LazyCat/LightOS WebShell provider LPK apps, debugging provider discovery, launch URL, session restore, mobile terminal UX, lightos-admin return navigation, Catlink, lightosctl exec/forward, Publish API, or zellij/tmux/web terminal adapters; also when calling LightOS core /api/* directly, parsing yamux terminal streams, or replacing lightos-core. 触发词：开发WebShell provider、WebShell调试、LightOS终端、会话恢复、手机终端、lightosctl桥接、lightos-core契约、yamux终端流。
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: use-rutis
+disable-model-invocation: true
 description: Use when 编写 rutis 插件（TypeScript/Bun/Python/Go/Swift/Kotlin）、在 Rust 中嵌入 rutis host、写 rutis.json 运行配置、排查插件不加载/插件不启动/服务未提供/服务冲突/事件收不到/跨进程调用失败/死锁、热重载不生效、生命周期异常、跨机器节点连接、需要服务按依赖启停或被替换时热切换。触发词：rutis、rutis-host、definePlugin、ctx.provide、inject、Cordis、plugin runtime、hot reload、SyncWaitCycle。
 ---
 

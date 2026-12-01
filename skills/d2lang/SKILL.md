@@ -1,5 +1,6 @@
 ---
 name: d2lang
+disable-model-invocation: true
 description: Use when creating, validating, exporting, embedding, or automating D2/D2Lang diagrams, .d2 files, diagram-as-code architecture diagrams, CLI watch/render workflows, CI exports, or Go/Node programmatic diagram generation.
 ---
 

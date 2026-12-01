@@ -1,5 +1,6 @@
 ---
 name: lazycat-playground-writer
+disable-model-invocation: true
 description: Use when writing or publishing an article (攻略) to the LazyCat Playground (lazycat.cloud/playground), taking app screenshots via a shared browser, uploading screenshots into the ByteMD CodeMirror editor, masking sensitive fields like device IDs and API keys in screenshots, or asking a logged-in user to complete login/cover/category steps. Covers the paste-to-upload trick, workflow URL, publish-finished confirmation, and ServerChan sendkey channel pitfalls.
 ---
 

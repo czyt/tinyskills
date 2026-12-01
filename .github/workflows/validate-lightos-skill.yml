@@ -37,7 +37,8 @@ jobs:
           match = re.match(r'^---\n(.*?)\n---\n', text, re.S)
           assert match, 'Missing YAML frontmatter'
           metadata = yaml.safe_load(match[1])
-          assert set(metadata) == {'name', 'description'}
+          assert set(metadata) == {'name', 'description', 'disable-model-invocation'}
+          assert metadata['disable-model-invocation'] is True
           assert metadata['name'] == root.name
           assert 0 < len(metadata['description']) <= 1024
           assert len(text.splitlines()) < 500

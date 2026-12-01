@@ -1,5 +1,6 @@
 ---
 name: yzma
+disable-model-invocation: true
 description: "Use this skill when working with yzma library for Go applications that integrate llama.cpp for local LLM inference. Triggers when creating, modifying, or debugging Go code that uses github.com/hybridgroup/yzma for language models, vision models, embeddings, or tool calling."
 ---
 

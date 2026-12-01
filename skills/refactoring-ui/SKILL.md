@@ -1,5 +1,6 @@
 ---
 name: refactoring-ui
+disable-model-invocation: true
 description: Use when 设计新界面、界面看起来难看/杂乱、布局与间距不协调、层级不清、配色刺眼或发灰、文字排版别扭、阴影层次不对、图片处理不当、需要设计评审或打磨收尾。覆盖层级、留白、字号阶梯、HSL 调色板、层次感、图片、空状态等 9 个主题的可执行规则。触发词：UI 设计、界面优化、设计系统、design review、视觉层级、留白、色阶、字体排版、refactoring ui。
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: justfile
+disable-model-invocation: true
 description: Just 命令运行器助手 - 编写、调试和优化 justfile。支持配方(recipe)编写、变量定义、条件表达式、函数使用、跨平台兼容、并行任务、错误处理等。触发词：写 justfile、创建配方、just 命令、任务运行器、项目命令管理、just 语法。
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: make-your-own-lightos-oci
+disable-model-invocation: true
 description: 从基础 Linux rootfs 制作、验证并发布 LightOS OCI 镜像。用户提到 rootfs 转 LightOS、Pond/Omarchy 桌面容器、oci-kit、lighos-init、OCI 文件元数据丢失、LightOS seed 初始化、GitHub Actions 打包、GHCR/Docker Hub 双发布时使用。覆盖发行版审计、Rust 工具、离线预装、原生桌面生命周期、实际最终层验收和 SemVer 发布；不把普通 Docker build 成功当成 LightOS 适配完成。
 ---
 

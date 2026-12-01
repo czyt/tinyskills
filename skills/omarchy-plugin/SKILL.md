@@ -1,5 +1,6 @@
 ---
 name: omarchy-plugin
+disable-model-invocation: true
 description: Use when creating, cloning, debugging, validating, installing, or publishing third-party Omarchy Quattro shell plugins built with QML and Quickshell, including bar widgets, panels, overlays, menus, services, and full bar replacements.
 ---
 

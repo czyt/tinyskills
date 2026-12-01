@@ -1,5 +1,6 @@
 ---
 name: homebrew-github-publish
+disable-model-invocation: true
 description: Homebrew Tap GitHub 发布助手 - 自动更新 Casks 和 Formulas 版本并发布到 GitHub Tap 仓库。支持首次发布引导（版本差异触发策略）、手动版本输入、自动版本检测、sha256 校验和计算、多架构支持（arm64/x64）。触发词：首次发布 Homebrew、创建新 Homebrew Cask、更新 Homebrew Cask、发布到 Homebrew Tap、更新 Formula 版本、创建 Homebrew 包。
 ---
 

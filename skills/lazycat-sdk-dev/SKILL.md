@@ -1,5 +1,6 @@
 ---
 name: lazycat-sdk-dev
+disable-model-invocation: true
 description: Use when building LazyCat SDK integrations in Go/JS, WebShell frontend features, notifications, MCP providers, MCP gateway aggregation, Skill/MCP resource discovery, dynamic MCP tool lists, import_resources/resource_exports, .lzcx app access, user-delegated LazyCat app-to-app calls, remote network programming via remotesocks/GetNetstack, or cross-network TCP/UDP dial/listen and port forwarding.
 ---
 

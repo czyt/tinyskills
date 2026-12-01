@@ -1,5 +1,6 @@
 ---
 name: go-kratos
+disable-model-invocation: true
 description: "Go-Kratos 微服务框架开发助手。触发词：kratos、protobuf API 定义、Go 微服务分层架构、HTTP/gRPC 服务配置、中间件开发、JWT/Casbin 认证、buf 生成工具、proto validate、WebSocket/文件上传。即使未明确提及 kratos，当涉及这些主题或项目包含 buf.yaml、internal/service、internal/biz 目录时也应触发。"
 ---
 

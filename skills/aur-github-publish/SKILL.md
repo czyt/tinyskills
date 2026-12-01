@@ -1,5 +1,6 @@
 ---
 name: aur-github-publish
+disable-model-invocation: true
 description: 创建、更新、验证并发布 AUR 包及 GitHub Actions 自动化。覆盖第三方版本监控、自有项目 tag 发布、GoReleaser、预编译多架构包、deb/rpm/tar.gz/AppImage，以及没有版本化 URL、只提供 mutable latest 下载地址的上游。用户提到首次发布 AUR、创建或更新 PKGBUILD、AUR 自动发布、pkgrel、checksum、updpkgsums、GoReleaser AUR、latest deb 自动检测时使用。
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: gemini-cli
+disable-model-invocation: true
 description: 当用户提到"用Gemini分析"、"看图"、"听录音"时触发。
 ---
 # Gemini CLI 助手
